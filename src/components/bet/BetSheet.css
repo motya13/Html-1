@@ -1,0 +1,90 @@
+.bet-sheet .sheet-title{
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.amount-wrap{ margin-bottom: 10px; }
+
+.chips{
+  display:flex; gap:8px; justify-content:center; margin-top:10px;
+}
+.chips button{
+  all:unset; cursor:pointer;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.12);
+  color:#e6eefc;
+  padding: 8px 10px;
+  border-radius: 12px;
+  font-weight: 800;
+  font-size: 12px;
+}
+.chips button:active{ transform: translateY(1px); }
+
+.auto-row{
+  display: grid;
+  grid-template-columns: auto auto 1fr auto;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0 10px;
+}
+
+.auto-toggle{
+  width: 46px; height: 28px; border-radius: 999px;
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.16);
+  position: relative;
+  transition: background .18s ease, border-color .18s ease;
+}
+.auto-toggle .knob{
+  position:absolute; top: 2px; left: 2px;
+  width: 24px; height: 24px; border-radius: 50%;
+  background: #fff;
+  transition: transform .18s ease;
+}
+.auto-toggle.on{
+  background: #1a66e8;
+  border-color: rgba(120,185,255,.6);
+}
+.auto-toggle.on .knob{
+  transform: translateX(18px);
+}
+
+.auto-label{ opacity:.85; font-size: 13px; }
+.auto-x{
+  width: 80px; text-align: right;
+  background: transparent; border: none; border-bottom: 1px solid rgba(255,255,255,.2);
+  color: #fff; padding: 6px 2px; outline: none; font-weight: 700;
+}
+.auto-x:disabled{ opacity:.6; }
+.auto-suffix{ opacity:.8; margin-left: -4px; }
+
+.btn-place{
+  width:100%;
+  padding: 12px 14px;              /* кнопка меньше */
+  border-radius: 12px;
+  background: linear-gradient(180deg, #2a7cff, #1a66e8);
+  color:#fff; border: 1px solid rgba(120,185,255,.5);
+  font-weight: 900; letter-spacing: .2px;
+  cursor: pointer;
+  box-shadow: 0 10px 28px rgba(0,112,255,.28);
+}
+.btn-place:active{ transform: translateY(1px); }
+
+.bet-error{
+  text-align:center;
+  color:#ff7b7b;
+  font-size:12px;
+  margin:8px 0 0;
+  min-height: 14px;
+}
+
+.bet-note{
+  text-align:center; color:#9cc3ff; margin:10px 0 2px; font-size:12px;
+}
+
+.place-bet-btn{
+  padding: 10px 14px !important;
+  border-radius: 12px !important;
+  font-size: 14px !important;
+  box-shadow: 0 12px 28px rgba(0,112,255,.28) !important;
+}

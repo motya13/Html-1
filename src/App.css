@@ -1,38 +1,114 @@
 .App {
-  text-align: center;
+    min-height: 100vh;
+    background: radial-gradient(1200px 800px at 50% -400px, rgba(65,105,225,.25), transparent),
+        linear-gradient(150deg, #05060f 0%, #04030c 60%, #060b1c 100%);
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.tg-locked-screen {
+    min-height: 100vh;
+    background: radial-gradient(900px 600px at 50% -10%, #1b1f2e 0%, #090c16 60%, #060811 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 18px;
+    color: #f5f7ff;
+    text-align: center;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.tg-locked-card {
+    max-width: 420px;
+    width: 100%;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 24px;
+    padding: 32px 28px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.55);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.tg-lock-icon {
+    font-size: 42px;
+    margin-bottom: 12px;
 }
 
-.App-link {
-  color: #61dafb;
+.tg-locked-card h2 {
+    margin-bottom: 10px;
+    font-size: 24px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.tg-locked-card p {
+    font-size: 15px;
+    line-height: 1.5;
+    opacity: 0.85;
+}
+
+.tg-lock-spinner {
+    margin: 20px auto 0;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 3px solid rgba(255,255,255,0.15);
+    border-top-color: rgba(255,255,255,0.7);
+    animation: tgSpin 0.85s linear infinite;
+}
+
+.app-loading-screen {
+    min-height: 100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:18px;
+    background: radial-gradient(1200px 700px at 50% -20%, rgba(0,109,255,.2), transparent),
+        #05060f;
+    color:#f8fbff;
+    text-align:center;
+}
+.loading-logo{
+    width:82px;
+    height:82px;
+    border-radius:24px;
+    border:1px solid rgba(255,255,255,.2);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:30px;
+    font-weight:900;
+    letter-spacing:.2em;
+    box-shadow:0 25px 60px rgba(0,0,0,.55);
+}
+.loading-text{
+    font-size:18px;
+    font-weight:800;
+    display:flex;
+    flex-direction:column;
+    gap:4px;
+}
+.loading-text span{
+    font-size:13px;
+    font-weight:400;
+    opacity:.75;
+}
+.loading-meter{
+    width:180px;
+    height:6px;
+    border-radius:999px;
+    background:rgba(255,255,255,.15);
+    overflow:hidden;
+}
+.loading-meter span{
+    display:block;
+    height:100%;
+    border-radius:inherit;
+    background:linear-gradient(120deg,#2a7cff,#7d6bff);
+    animation:loadingPulse 1.2s ease-in-out infinite;
+}
+
+@keyframes tgSpin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+@keyframes loadingPulse{
+    0%{transform:translateX(-100%);}
+    50%{transform:translateX(-10%);}
+    100%{transform:translateX(100%);}
 }
